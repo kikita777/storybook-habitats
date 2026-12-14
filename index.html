@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="九个绘本风 3D 栖息地。旋转查看拆件，只展示最新的近看修订版。">
+<title>九座栖息地 · 空间绘本</title><link rel="stylesheet" href="style.css"><script src="viewer.js?v=3" defer></script>
+</head><body>
+<main>
+<header class="mast"><div><p class="eyebrow">SPATIAL STORYBOOK</p><h1>九座栖息地</h1></div><p class="edition">一本可以转动的空间绘本 · 近看修订</p></header>
+<section class="spread" aria-label="栖息地 3D 检视">
+<div id="viewer" class="loading"><canvas tabindex="0" aria-label="拖动旋转 3D 模型，也可用方向键"></canvas><p id="status" role="status"></p><p class="hint">拖动旋转 · 双指或滚轮缩放</p></div>
+<aside class="panel">
+<div><p class="eyebrow">当前场景</p><h2 id="title">极地来信</h2><p id="desc">极光下的灯塔、冰河与雪地里的小熊。</p></div>
+<div class="controls">
+<p id="changes" hidden></p>
+<div class="tools"><button id="reset">正面</button><button id="rear">背面</button><button id="spin" aria-pressed="false">自动旋转</button></div>
+<select id="part" aria-label="单独查看部件"><option value="">查看整景</option></select>
+<a id="download" href="models/glacier-checked.glb" download>下载当前 GLB</a>
+</div>
+</aside>
+</section>
+<nav id="scenes" aria-label="选择栖息地"></nav>
+</main></body></html>
